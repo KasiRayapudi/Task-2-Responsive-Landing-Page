@@ -26,9 +26,15 @@ and JavaScript.
 3. Open index.html using Live Server.
 4. View the website in your browser.
 
+
 ## Responsive Testing
-Tested at a mobile viewport width of 375px
-and desktop screen widths.
+
+The website was tested at the following viewport widths:
+- **Mobile:** 375px
+- **Tablet:** 768px
+- **Desktop:** 1366px
+All three layouts were checked for proper alignment, responsive images, and horizontal overflow.
+
 
 ## Developer
 Rayapudi Kasi
